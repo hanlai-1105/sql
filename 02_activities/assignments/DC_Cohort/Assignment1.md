@@ -205,5 +205,8 @@ Consider, for example, concepts of fariness, inequality, social structures, marg
 
 
 ```
-Your thoughts...
-```
+My thoughts...
+The passage shows how Pakistan's National Database and Registration Authority (NADRA) embeds social values and political assumptions into its digital ID system, shaping who is recognized as a legitimate citizen. By requiring every individual to belong to a family with two married parents, NADRA turns social norms into technical rules. This design excludes those who do not fit the traditional model—such as single mothers, orphans, same-gender couples, and members of the khawaja sira (third-gender) community. Some are even forced to fake documents, and orphans are randomly "assigned" families just so their records can exist. These cases show that what seems like a technical process actually determines whose identity the state accepts.
+
+In everyday life, many data systems also carry similar value systems. For instance, banking apps may require customers to list a "spouse" before granting joint access, assuming everyone is married. Additionally, ride-sharing apps may require users to select a "home" address, implying stability and permanent residence, which excludes those without one. These examples highlight that data systems reflect the societies that design them. Fairness and inclusion depend not only on laws but on design choices made by humans (e.g., engineers). As the passage suggests, technology carries human values within its structure, and even small technical decisions can shape people's access to rights and recognition.
+
