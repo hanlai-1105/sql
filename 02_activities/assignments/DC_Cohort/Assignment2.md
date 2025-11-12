@@ -53,9 +53,37 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
-```
-Your answer...
-```
+Here are two possible architectures for the CUSTOMER_ADDRESS table.
+Option 1: Type 1 – Overwrite Changes
+The existing address record is updated whenever a customer moves.
+The table keeps only the current address.
+Historical addresses are not retained.
+When the address changes, the row is updated — the previous data is lost.
+Example structure:
+Column Name	   Description
+Customer_ID	    Links to the Customer table
+Street	        Customer’s street address
+City	        City of residence
+Province	    Province or state
+Postal_Code	    Postal or ZIP code
+Country	        Country name
+
+Option 2: Type 2 – Retain Address History
+A new record will be added whenever a customer’s address changes.
+The table includes date tracking fields to record when each address was valid.
+Historical addresses are preserved.
+When the address changes, a new row is added with updated details.
+Example structure:
+Column Name	Description
+Customer_ID	Links to the Customer table
+Street	    Customer’s street address
+City	    City of residence
+Province	Province or state
+Postal_Code	Postal or ZIP code
+Country	    Country name
+Start_Date	When the address became active
+End_Date	When the address stopped being active
+Is_Current	Indicates if this is the active address
 
 ***
 
@@ -183,5 +211,11 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
-```
+My thoughts...
+The article highlights something many people never think about: technology that appears automated is often built on large amounts of human labour. The comparison to sewing makes this point clear. At first glance, a garment looks simple, but the work behind it is extremely detailed and manual. The same is true with machine learning. We imagine neural networks as autonomous systems that learn on their own, yet they depend on millions of tiny human decisions.
+
+Training datasets like ImageNet and WordNet were not created by machines. They were built by people who looked at photos, assigned labels, sorted words, and applied categories. This labour is invisible, repetitive, and often poorly paid. When an AI model recognizes a dog or categorizes a person, it is relying on the judgments, assumptions, and biases of the people who labeled the data in the first place.
+
+This raises important questions about bias. If the individuals who create these labels bring their own cultural assumptions, stereotypes or blind spots, those biases become part of the model. The ImageNet Roulette project revealed this when the system labeled some people with strange or offensive terms. The results were not mistakes made by an algorithm. They were reflections of how people had categorized images and language long before.
+
+The rapid spread of large language models and image recognition systems means these hidden decisions are expanding into many parts of daily life. What looks like objective technology is actually a social product shaped by human labour, power structures and values. The article reminds us that we cannot talk about AI without talking about the people who build it and the society that shapes it.
